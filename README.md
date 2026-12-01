@@ -32,7 +32,6 @@ Ever open your fridge and have no idea what to cook? This project aims to make t
 
 I'm building this project to improve my web development skills and explore how food, nutrition data, and interactive tools can work together.
 
-
 ##  Roadmap
 
 - [ ] Create the initial website layout
