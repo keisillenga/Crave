@@ -30,6 +30,29 @@ button {
     cursor: pointer;
     border: none;
 }
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 8%;
+    background: var(--surface);
+    border-bottom: 1px solid var(--border);
+    gap: 20px;
+}
+.logo {
+    color: var(--dark-green);
+    font-weight: 700;
+    font-size: 20px;
+    text-decoration: none;
+}
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+
+
 
 
 
