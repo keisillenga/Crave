@@ -23,4 +23,13 @@ body {
     font-family: "DM Sans", sans-serif;
     line-height: 1.6;
 }
+button, input, select {
+    font: inherit;
+}
+button {
+    cursor: pointer;
+    border: none;
+}
+
+
 
