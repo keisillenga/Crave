@@ -16,5 +16,23 @@ const  recipes = [
          "Mix everything until combined.",
         "Cook small pancakes on both side until golden."
       ],
+      calories: 350,
+      protein: 15,
+      carbs: 55,
+      fat: 8,
+      time: 15,
+      diet: ["vegetarian"]
+},
+{
+  id: 2,
+  name: "Greek Yogurt Bowl",
+  meal: "breakfast",
+  discription: "A simple breakfast with yogurt, fruit and oats.",
+  ingredients: [
+  { name: "yogurt", amount: "200 g" },
+  {name: "banana", amount: "1" },
+  {name: "oats", amount: " 40 g" },
+  {name: "walnuts", amount: " 15 g' }
+    ],
       
       
