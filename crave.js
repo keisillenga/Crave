@@ -33,6 +33,21 @@ const  recipes = [
   {name: "banana", amount: "1" },
   {name: "oats", amount: " 40 g" },
   {name: "walnuts", amount: " 15 g' }
+  ],
+  instructions: [
+    "Put the yogurt in a bowl.",
+    "Slice the banana .",
+    "Add the oats and walnuts.",
+    "Mix or arrange the ingredients and enjoy."
     ],
+   calories: 380,
+   protein: 18,
+   carbs: 48,
+   fat: 13;
+   time: 5,
+   diet: ["vegetarian" , "high-protein"]
+},
+{
+    
       
       
