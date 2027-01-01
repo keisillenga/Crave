@@ -58,6 +58,21 @@ const  recipes = [
   {name: "egg", amount: "1"},
   {name: "lemon", amount: "1 teaspoon juice" }
   ],
+  instructions: [
+     "Boil the egg for about 8-10 minutes.",
+     "Mash the avocado with lemon juice.",
+     "Toast the bread.",
+     "Spread the avocado on the toast.",
+     "Add sliced egg on top."
+  ],
+  calories: 360,
+  protein: 14,
+  carbs: 32,
+  fat: 19,
+  time: 15,
+  diet: ["vegetarian"]
+},
+    
   
     
       
