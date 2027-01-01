@@ -10,4 +10,11 @@ const  recipes = [
       {name: "egg", amount:"1" },
       {name: "milk" ,amount:"50 ml" },
       ],
+      instructions: [
+         "Mash the banana in a bowl.",
+         "Add the egg, oats and milk.",
+         "Mix everything until combined.",
+        "Cook small pancakes on both side until golden."
+      ],
+      
       
