@@ -48,6 +48,17 @@ const  recipes = [
    diet: ["vegetarian" , "high-protein"]
 },
 {
+  id: 3,
+  name: "Avocado Egg Toast",
+  meal: "breakfast",
+  discription: "Crunchy toast with creamy avocado and boiled egg.",
+  ingredients: [
+  {name: "bread", amount: "2 slices", },
+  {name: "avocado", amount: " 1/2"},
+  {name: "egg", amount: "1"},
+  {name: "lemon", amount: "1 teaspoon juice" }
+  ],
+  
     
       
       
