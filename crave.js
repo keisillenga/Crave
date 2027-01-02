@@ -124,6 +124,33 @@ const  recipes = [
   time: 20,
   diet: ["vegetarian"]
 },
+{
+  id:6, 
+  name: "Tuna Rice Salad",
+  meal: "lunch",
+  description: "A fresh and protein-rich salad with tuna and rice.",
+  ingredients: [
+  { name: "tuna", amount: "100 g", },
+  { name: "rice", amount: " 100 g cooked" },
+  { name: "cucumber", amount: "1/2" },
+  { name: "tomato", amount: "1" },
+  { name: "lemon", amount: "1 teaspoon juice" }
+  ],
+  instructions: [
+  "Cook the rice and let it cool",
+  "Drain the tuna",
+  "Chop the cucumber and tomato.",
+  "Combine everything in a bowl.",
+  "Add lemon juice and mix."
+  ],
+  calories: 390,
+  protein: 30,
+  carbs: 45,
+  fat: 7,
+  time: 15,
+  diet: ["high-protein"]
+},
+  
     
   
   
