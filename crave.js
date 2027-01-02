@@ -98,6 +98,35 @@ const  recipes = [
     time: 25,
     diet: ["high-protein"]
 },
+{
+  id: 5,
+  name: "Creamy Mushroom Pasta",
+  meal: "lunch",
+  description: "Comforting pasta with mushrooms and a creamt cauce.",
+  ingredients: [
+  { name: "pasta", amount: "100 g" },
+  { name: "mushrooms", amount: " 100 g" },
+  { name: "milk", amount: "500 ml" },
+  { name: "cheese", amount: "30 g" },
+  { name: "garlic', amount: "1 clove" }
+  ],
+  instructions: [
+    "Cook the pasta according to the package instructions.",
+    "Slice the mashrooms and garlic.",
+    "Cook them in a pan until softened.",
+    "Add the milk and cheese.",
+    "Mix the sauce with the pasta and serve."
+  ],
+  calories: 510,
+  protein: 21,
+  carbs: 70,
+  fat: 15,
+  time: 20,
+  diet: ["vegetarian"]
+},
+    
+  
+  
 
     
   
