@@ -72,6 +72,33 @@ const  recipes = [
   time: 15,
   diet: ["vegetarian"]
 },
+{
+  id: 4,
+  name: "Chicken Rice Bowl",
+  meal: "lunch",
+  description: "A balanced meal with chicken , rice and vegetables.",
+  ingredients: [
+  { name: "chicken", amount: "120g" },
+  { name: "rice", amount: "100 g cooked" },
+  { name: "cucumber", amount: "1/2" },
+  { name: "tomato", amount: "1" },
+  { name: "olive oil", amount: "1 teaspoon" }
+    ],
+  instructions: [
+    "Cook the rice according to the package instructions.",
+    "Season and cook the chicken thoroughly.",
+    "Chop the cucumber and tomato.",
+    "Place the rice and vegetables in a bowl.",
+    "Add the chicken and olive oil."
+    ],
+    calories: 480,
+    protein: 38,
+    carbs: 55,
+    fat: 11,
+    time: 25,
+    diet: ["high-protein"]
+},
+
     
   
     
